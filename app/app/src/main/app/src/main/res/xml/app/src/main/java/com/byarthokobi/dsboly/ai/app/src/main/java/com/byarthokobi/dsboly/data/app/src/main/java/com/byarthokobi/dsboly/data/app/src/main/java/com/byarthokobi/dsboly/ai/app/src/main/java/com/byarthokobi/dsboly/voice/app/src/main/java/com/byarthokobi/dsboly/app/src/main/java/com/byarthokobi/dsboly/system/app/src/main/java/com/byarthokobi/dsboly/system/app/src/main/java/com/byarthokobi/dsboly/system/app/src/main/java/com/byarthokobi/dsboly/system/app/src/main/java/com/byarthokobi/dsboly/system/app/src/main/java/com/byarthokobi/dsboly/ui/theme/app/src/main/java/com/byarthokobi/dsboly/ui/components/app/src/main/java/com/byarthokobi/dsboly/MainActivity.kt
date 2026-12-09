@@ -395,6 +395,4 @@ class MainActivity : ComponentActivity() {
                                             inputText = inputText,
                                             hasImage = selectedImage != null,
                                             onInputChange = { inputText = it },
-                                            onSendClick = { handleUserQuery(inputText) },
-                                            onMicClick = {
-                                                if 
+                                            onSendClick = { handleUserQuery(inputText) }
