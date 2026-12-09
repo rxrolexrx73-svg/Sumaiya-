@@ -397,3 +397,4 @@ class MainActivity : ComponentActivity() {
                                             onInputChange = { inputText = it },
                                             onSendClick = { handleUserQuery(inputText) },
                                             onMicClick = {
+                                                if 
